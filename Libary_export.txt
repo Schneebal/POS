@@ -1,0 +1,19 @@
+#if defined(MYLIB_STATIC)
+#  define MYLIB_EXPORT
+#elif defined(MYLIB_LIBRARY)
+#  define MYLIB_EXPORT Q_DECL_EXPORT
+#else
+#  define MYLIB_EXPORT Q_DECL_IMPORT
+#endif
+
+Libary side:
+- Dynamic:
+  config += shared
+  DEFINES += MYLIB_LIBRARY
+- Static:
+  CONFIG += staticlib
+  DEFINES += MYLIB_STATIC
+
+App side:
+add libary wizard
+if special macros like *_EXPORT then adapt
