@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/images">
+        <file>Earthmap.jpg</file>
+        <file>Latitude and Longitude of the Earth.png</file>
+    </qresource>
+</RCC>
