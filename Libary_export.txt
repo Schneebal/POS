@@ -17,3 +17,6 @@ Libary side:
 App side:
 add libary wizard
 if special macros like *_EXPORT then adapt
+
+L$$PWD/Libary
+$$PWD/Include
